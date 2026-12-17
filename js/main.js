@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Fetch and render data
-    fetch('/data.json')
+    fetch('/data.json?v=2')
         .then(res => res.json())
         .then(data => {
             const renderGrid = (containerSelector, items, isEvent) => {
@@ -47,7 +47,8 @@ document.addEventListener('DOMContentLoaded', () => {
             };
 
             renderGrid('#teams .team-grid', data.teams, false);
-            renderGrid('#events .event-grid', data.events, true);
+            renderGrid('#community-events', data.events.community, true);
+            renderGrid('#other-events', data.events.other, true);
             renderGrid('#friends .team-grid', data.friends, false);
 
             // Apply AOS delay and init

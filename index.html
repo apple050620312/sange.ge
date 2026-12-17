@@ -33,7 +33,7 @@
     <noscript>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     </noscript>
-    <link rel="stylesheet" href="/css/style.css?v=17">
+    <link rel="stylesheet" href="/css/style.css?v=18">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript>
         <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -130,7 +130,14 @@
     <section id="events" class="section">
         <div class="container">
             <h2 class="section-title" data-aos="fade-up">參與活動</h2>
-            <div class="default-grid event-grid"></div>
+            <section class="event-group" aria-labelledby="community-events-title">
+                <h3 id="community-events-title" class="event-group-title" data-aos="fade-up">資訊社群</h3>
+                <div id="community-events" class="default-grid event-grid"></div>
+            </section>
+            <section class="event-group" aria-labelledby="other-events-title">
+                <h3 id="other-events-title" class="event-group-title" data-aos="fade-up">其他活動</h3>
+                <div id="other-events" class="default-grid event-grid"></div>
+            </section>
         </div>
     </section>
 
@@ -150,7 +157,7 @@
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="/js/main.js"></script>
+    <script src="/js/main.js?v=2"></script>
 </body>
 
 </html>

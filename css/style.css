@@ -278,6 +278,23 @@ ul {
   border-radius: 2px;
 }
 
+.event-group + .event-group {
+  margin-top: 72px;
+}
+
+.event-group-title {
+  border-left: 3px solid var(--primary-color);
+  color: #fff;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  margin-bottom: 24px;
+  padding-left: 14px;
+}
+
+.event-grid {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
 /* Skills */
 .skills-grid {
   display: grid;
@@ -592,6 +609,10 @@ ul {
 }
 
 @media (max-width: 480px) {
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+
   .default-card {
     flex-direction: row;
     align-items: center;

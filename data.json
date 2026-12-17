@@ -25,128 +25,174 @@
       "desc": "Linktree"
     }
   ],
-  "events": [
-    {
-      "url": "https://www.computextaipei.com.tw/",
-      "logo": "/images/events/computex2026.webp",
-      "title": "COMPUTEX 2026",
-      "desc": "專業人士"
-    },
-    {
-      "url": "https://summit.g0v.tw/2026/",
-      "logo": "/images/events/g0vsummit2026.webp",
-      "title": "g0v Summit 2026",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://cybersec.ithome.com.tw/2026/",
-      "logo": "/images/events/cybersec2026.webp",
-      "title": "CYBERSEC 2026",
-      "desc": "參展者"
-    },
-    {
-      "url": "https://sitcon.org/2026",
-      "logo": "/images/events/sitcon2026.webp",
-      "title": "SITCON 2026",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://devfest-taipei.gdg.tw/2025/",
-      "logo": "/images/events/devfesttaipei2025.webp",
-      "title": "DevFest Taipei 2025",
-      "desc": "場務組"
-    },
-    {
-      "url": "https://mopcon.org/2025/",
-      "logo": "/images/events/mopcon2025.webp",
-      "title": "MOPCON 2025",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://www.infurnity.com/",
-      "logo": "/images/events/infurnity2025.webp",
-      "title": "獸無限 2025",
-      "desc": "市民"
-    },
-    {
-      "url": "https://www.taiwanpride.lgbt/",
-      "logo": "/images/events/taiwanpride2025.webp",
-      "title": "2025 台灣同志遊行",
-      "desc": "遊行者"
-    },
-    {
-      "url": "https://tw.pycon.org/2025/",
-      "logo": "/images/events/pycontw.webp",
-      "title": "PyCon TW 2025",
-      "desc": "場務組"
-    },
-    {
-      "url": "https://hitcon.org/2025/",
-      "logo": "/images/events/hitcon2025.webp",
-      "title": "HITCON 2025",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://coscup.org/2025/",
-      "logo": "/images/events/coscup2025.webp",
-      "title": "COSCUP 2025",
-      "desc": "場務組"
-    },
-    {
-      "url": "https://sitcon.camp/2025/",
-      "logo": "/images/events/sitconcamp2025.webp",
-      "title": "SITCON Camp 2025",
-      "desc": "學員"
-    },
-    {
-      "url": "https://www.computextaipei.com.tw/",
-      "logo": "/images/events/computex2025.webp",
-      "title": "COMPUTEX 2025",
-      "desc": "專業人士"
-    },
-    {
-      "url": "https://sitcon.org/2025/",
-      "logo": "/images/events/sitcon2025.webp",
-      "title": "SITCON 2025",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://mopcon.org/2024/",
-      "logo": "/images/events/mopcon2024.webp",
-      "title": "MOPCON 2024",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://tw.pycon.org/2024/",
-      "logo": "/images/events/pycontw.webp",
-      "title": "PyCon TW 2024",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://hitcon.org/2024/",
-      "logo": "/images/events/hitcon2024.webp",
-      "title": "HITCON 2024",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://coscup.org/2024/",
-      "logo": "/images/events/coscup2024.webp",
-      "title": "COSCUP 2024",
-      "desc": "會眾"
-    },
-    {
-      "url": "https://hackathon.sitcon.org/2024/",
-      "logo": "/images/events/sitconhackathon2024.webp",
-      "title": "SITCON Hackathon 2024",
-      "desc": "參賽者"
-    },
-    {
-      "url": "https://summit.g0v.tw/2024/",
-      "logo": "/images/events/g0vsummit2024.webp",
-      "title": "g0v Summit 2024",
-      "desc": "會眾"
-    }
-  ],
+  "events": {
+    "community": [
+      {
+        "url": "https://www.computextaipei.com.tw/",
+        "logo": "/images/events/computex2026.webp",
+        "title": "COMPUTEX 2026",
+        "desc": "專業人士"
+      },
+      {
+        "url": "https://coscup.org/2026/",
+        "logo": "/images/events/coscup2026.webp",
+        "title": "COSCUP 2026",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://tw.pycon.org/2026/",
+        "logo": "/images/events/pycontw2026.webp",
+        "title": "PyCon TW 2026",
+        "desc": "場務組"
+      },
+      {
+        "url": "https://devfest-taipei.gdg.tw/2026/",
+        "logo": "/images/events/devfesttaipei2026.webp",
+        "title": "DevFest Taipei 2026",
+        "desc": "議程組"
+      },
+      {
+        "url": "https://summit.g0v.tw/2026/",
+        "logo": "/images/events/g0vsummit2026.webp",
+        "title": "g0v Summit 2026",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://cybersec.ithome.com.tw/2026/",
+        "logo": "/images/events/cybersec2026.webp",
+        "title": "CYBERSEC 2026",
+        "desc": "參展者"
+      },
+      {
+        "url": "https://sitcon.org/2026",
+        "logo": "/images/events/sitcon2026.webp",
+        "title": "SITCON 2026",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://devfest-taipei.gdg.tw/2025/",
+        "logo": "/images/events/devfesttaipei2025.webp",
+        "title": "DevFest Taipei 2025",
+        "desc": "場務組"
+      },
+      {
+        "url": "https://mopcon.org/2025/",
+        "logo": "/images/events/mopcon2025.webp",
+        "title": "MOPCON 2025",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://tw.pycon.org/2025/",
+        "logo": "/images/events/pycontw.webp",
+        "title": "PyCon TW 2025",
+        "desc": "場務組"
+      },
+      {
+        "url": "https://hitcon.org/2025/",
+        "logo": "/images/events/hitcon2025.webp",
+        "title": "HITCON 2025",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://coscup.org/2025/",
+        "logo": "/images/events/coscup2025.webp",
+        "title": "COSCUP 2025",
+        "desc": "場務組"
+      },
+      {
+        "url": "https://sitcon.camp/2025/",
+        "logo": "/images/events/sitconcamp2025.webp",
+        "title": "SITCON Camp 2025",
+        "desc": "學員"
+      },
+      {
+        "url": "https://www.computextaipei.com.tw/",
+        "logo": "/images/events/computex2025.webp",
+        "title": "COMPUTEX 2025",
+        "desc": "專業人士"
+      },
+      {
+        "url": "https://sitcon.org/2025/",
+        "logo": "/images/events/sitcon2025.webp",
+        "title": "SITCON 2025",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://mopcon.org/2024/",
+        "logo": "/images/events/mopcon2024.webp",
+        "title": "MOPCON 2024",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://tw.pycon.org/2024/",
+        "logo": "/images/events/pycontw.webp",
+        "title": "PyCon TW 2024",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://hitcon.org/2024/",
+        "logo": "/images/events/hitcon2024.webp",
+        "title": "HITCON 2024",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://coscup.org/2024/",
+        "logo": "/images/events/coscup2024.webp",
+        "title": "COSCUP 2024",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://hackathon.sitcon.org/2024/",
+        "logo": "/images/events/sitconhackathon2024.webp",
+        "title": "SITCON Hackathon 2024",
+        "desc": "參賽者"
+      },
+      {
+        "url": "https://summit.g0v.tw/2024/",
+        "logo": "/images/events/g0vsummit2024.webp",
+        "title": "g0v Summit 2024",
+        "desc": "會眾"
+      }
+    ],
+    "other": [
+      {
+        "url": "https://khpride.org/",
+        "logo": "/images/events/kaohsiungpride2026.webp",
+        "title": "高雄同志遊行 2026",
+        "desc": "遊行者"
+      },
+      {
+        "url": "https://www.gdi.org.tw/pride",
+        "logo": "/images/events/taichungpride2026.webp",
+        "title": "台中同志遊行 2026",
+        "desc": "遊行者"
+      },
+      {
+        "url": "https://www.taiwanpride.lgbt/",
+        "logo": "/images/events/taiwanpride2026.webp",
+        "title": "台灣同志遊行 2026",
+        "desc": "遊行者"
+      },
+      {
+        "url": "https://www.furryteaparty.com/zh-TW",
+        "logo": "/images/events/ichahwemao2026.webp",
+        "title": "以茶會毛 2026",
+        "desc": "參與者"
+      },
+      {
+        "url": "https://www.infurnity.com/",
+        "logo": "/images/events/infurnity2025.webp",
+        "title": "獸無限 2025",
+        "desc": "市民"
+      },
+      {
+        "url": "https://www.taiwanpride.lgbt/",
+        "logo": "/images/events/taiwanpride2025.webp",
+        "title": "2025 台灣同志遊行",
+        "desc": "遊行者"
+      }
+    ]
+  },
   "friends": [
     {
       "url": "https://godwhite.com",
