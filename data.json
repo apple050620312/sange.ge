@@ -28,16 +28,10 @@
   "events": {
     "community": [
       {
-        "url": "https://www.computextaipei.com.tw/",
-        "logo": "/images/events/computex2026.webp",
-        "title": "COMPUTEX 2026",
-        "desc": "專業人士"
-      },
-      {
-        "url": "https://coscup.org/2026/",
-        "logo": "/images/events/coscup2026.webp",
-        "title": "COSCUP 2026",
-        "desc": "會眾"
+        "url": "https://devfest-taipei.gdg.tw/2026/",
+        "logo": "/images/events/devfesttaipei2026.webp",
+        "title": "DevFest Taipei 2026",
+        "desc": "議程組"
       },
       {
         "url": "https://tw.pycon.org/2026/",
@@ -46,10 +40,16 @@
         "desc": "場務組"
       },
       {
-        "url": "https://devfest-taipei.gdg.tw/2026/",
-        "logo": "/images/events/devfesttaipei2026.webp",
-        "title": "DevFest Taipei 2026",
-        "desc": "議程組"
+        "url": "https://coscup.org/2026/",
+        "logo": "/images/events/coscup2026.webp",
+        "title": "COSCUP 2026",
+        "desc": "會眾"
+      },
+      {
+        "url": "https://www.computextaipei.com.tw/",
+        "logo": "/images/events/computex2026.webp",
+        "title": "COMPUTEX 2026",
+        "desc": "專業人士"
       },
       {
         "url": "https://summit.g0v.tw/2026/",
