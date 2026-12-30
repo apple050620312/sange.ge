@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>找不到頁面</title>
+    <style>
+      body { font: 1rem/1.6 system-ui, sans-serif; display: grid; place-content: center; min-height: 90vh; margin: 0; padding: 1rem; color-scheme: light dark; }
+    </style>
+  </head>
+  <!-- 有這個檔，Cloudflare Pages 對 /tpass/ 底下缺少的檔案才會回 404，而不是以 200 回傳網站首頁；否則部署切換時 Service Worker 可能快取到錯的內容。 -->
+  <body>
+    <p>找不到這個頁面。<a href="/tpass/">回到 TPASS 打卡本</a></p>
+  </body>
+</html>
